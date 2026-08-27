@@ -36,7 +36,6 @@ img{
 
 .amarelo{
     background-color: yellow;
-    margin: 20px;
 }
 
 .grupo-espacado{
@@ -60,4 +59,16 @@ img{
 
 .grupo-maior{
     width: 520px;
+}
+
+.rosa{
+    background-color: #E8B6FF;
+    display: flex;
+    justify-content: space-between;
+}
+
+.itens-extremidade{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
 }
